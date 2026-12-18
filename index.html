@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Balu Mahendra — Digital Creator and Social Media Enthusiast.">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>Balu Mahendra | Digital Creator</title>
+  <style>
+    :root{--bg:#0b0b0d;--panel:#141418;--gold:#d9b56d;--muted:#a7a7ad;--white:#f7f5f0}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #25252a}
+    .brand{font-weight:800;letter-spacing:2px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:26px;color:#d0cfd2;font-size:14px}nav a:hover{color:var(--gold)}
+    .hero{min-height:78vh;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;padding:70px 0}
+    .eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:12px;font-weight:700}
+    h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-4px;margin:18px 0}
+    h1 span{color:var(--gold)}.intro{color:var(--muted);font-size:18px;max-width:540px}
+    .actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+    .btn{padding:13px 22px;border:1px solid var(--gold);border-radius:3px;font-weight:700;font-size:14px}
+    .primary{background:var(--gold);color:#17130c}.btn:hover{transform:translateY(-2px)}
+    .portrait{height:430px;border:1px solid #39332a;background:linear-gradient(145deg,#29241c,#111114 65%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .portrait:before{content:"BM";font-size:clamp(100px,18vw,190px);font-weight:900;color:#ffffff0b;letter-spacing:-12px}
+    .portrait small{position:absolute;bottom:18px;left:20px;color:#c6b48f;letter-spacing:3px;font-size:10px}
+    section{padding:75px 0;border-top:1px solid #25252a}.section-label{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase}
+    h2{font-size:36px;margin:8px 0 18px}.about{max-width:720px;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+    .card{background:var(--panel);border:1px solid #28282e;padding:25px;min-height:155px}
+    .card b{color:var(--gold);font-size:13px;letter-spacing:2px}.card h3{margin:12px 0 5px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .contact{background:linear-gradient(120deg,#19160f,#111114);padding:38px;border:1px solid #403522}
+    .contact p{color:var(--muted)}footer{padding:25px 0;color:#85858b;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){nav{gap:13px;font-size:12px}.hero{grid-template-columns:1fr;padding:55px 0}.portrait{height:300px;grid-row:1}.cards{grid-template-columns:1fr}h1{letter-spacing:-2px}.intro{font-size:16px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">BALU<span>.</span></a>
+      <nav><a href="#about">About</a><a href="#work">What I Do</a><a href="#contact">Contact</a></nav>
+    </header>
+    <main>
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Digital Creator · Social Media Enthusiast</div>
+          <h1>Hi, I'm<br><span>Balu Mahendra.</span></h1>
+          <p class="intro">I create, connect and share ideas through digital media. Welcome to my personal space on the internet.</p>
+          <div class="actions">
+            <a class="btn primary" href="#about">Discover More</a>
+            <a class="btn" href="#contact">Get In Touch</a>
+          </div>
+        </div>
+        <div class="portrait" aria-label="Portrait placeholder"><small>YOUR PHOTO GOES HERE</small></div>
+      </div>
+      <section id="about">
+        <div class="section-label">A little about me</div>
+        <h2>Creating with purpose.</h2>
+        <p class="about">I'm Balu Mahendra, a digital creator and social media enthusiast interested in creative communication, online communities and meaningful digital presence. This website is my home for sharing my work, interests and updates.</p>
+      </section>
+      <section id="work">
+        <div class="section-label">What I do</div>
+        <h2>Ideas into impact.</h2>
+        <div class="cards">
+          <article class="card"><b>01</b><h3>Digital Content</h3><p>Creating engaging content and sharing stories online.</p></article>
+          <article class="card"><b>02</b><h3>Social Media</h3><p>Building connections and growing digital communities.</p></article>
+          <article class="card"><b>03</b><h3>Creative Projects</h3><p>Exploring fresh ideas, visuals and digital experiences.</p></article>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="contact">
+          <div class="section-label">Let's connect</div>
+          <h2>Have an idea? Let's talk.</h2>
+          <p>For collaborations, creative projects or a friendly hello, connect with me on social media.</p>
+          <!-- Replace # with your real Instagram or other social profile URL -->
+          <a class="btn primary" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> Balu Mahendra. All rights reserved.</span><span>Made with purpose.</span></footer>
+  </div>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
